@@ -1,3 +1,5 @@
+> **相关仓库**：车机逆向研究（Root / 语音 / 投屏 / 生态分析）已独立到 [deku772/icar03-research](https://github.com/deku772/icar03-research)。本仓库只保留歌词 App 相关代码与文档。
+
 # IcarLyrics
 
 [![Release](https://img.shields.io/badge/release-v2.4.8-blue)](../../releases)
